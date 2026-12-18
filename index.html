@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071c2c">
+  <meta name="description" content="First Aid — clear, safety-focused first-aid education and emergency guidance.">
+  <title>First Aid — Be Ready. Stay Safe.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar glass">
+    <a class="brand" href="#" aria-label="First Aid home"><span class="brand-mark">✚</span><span>FIRST<span class="brand-light">AID</span></span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#guides">Guides</a><a href="#categories">Categories</a><a href="#medicine">Medicine safety</a><a href="#kit">First-aid kit</a>
+    </nav>
+    <a class="nav-emergency" href="#emergency"><span class="pulse-dot"></span> Emergency help</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="eyebrow-line"></span> EVERY SECOND MATTERS</div>
+        <h1>Be ready.<br><span>Stay safe.</span></h1>
+        <p class="hero-lede">Clear, practical first-aid guidance for everyday injuries and urgent situations. Know the next safe step.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="#categories">Explore first-aid guides <span>↗</span></a><a class="btn btn-quiet" href="#how-it-works">How it works <span>↓</span></a></div>
+        <div class="trust-row"><span>✓ Easy-to-follow guidance</span><span>✓ Safety-first information</span></div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="medical-orb"><div class="orb-cross">✚</div><span class="orb-ring"></span></div>
+        <div class="float-card float-card-top glass"><span class="float-icon mint">♥</span><span><b>Care starts here</b><small>Learn the basics</small></span></div>
+        <div class="float-card float-card-bottom glass"><span class="float-icon blue">＋</span><span><b>50+ topics</b><small>Browse by category</small></span></div>
+        <div class="hero-caption">FIRST AID KNOWLEDGE<br><b>FOR EVERYONE</b></div>
+      </div>
+    </section>
+
+    <section class="emergency-strip wrap" id="emergency">
+      <div class="emergency-symbol">!</div><div><b>Is someone in immediate danger?</b><p>Call emergency services now. In India, dial <strong>112</strong>. Do not delay professional help to browse this website.</p></div>
+      <a href="tel:112" class="btn btn-emergency">Call 112 <span>↗</span></a>
+    </section>
+
+    <section class="section wrap" id="categories">
+      <div class="section-heading reveal"><div><div class="eyebrow">FIND THE RIGHT GUIDE</div><h2>Explore <span>categories</span></h2><p>Choose a topic to see practical first-aid information and warning signs.</p></div><div class="category-count"><b id="topicCount">60</b><small>TOPICS</small></div></div>
+      <div class="search-row glass reveal"><span class="search-icon">⌕</span><input id="searchInput" type="search" placeholder="Search a problem, injury or symptom..." aria-label="Search first-aid topics"><button id="clearSearch" aria-label="Clear search">×</button></div>
+      <div class="filter-row" id="filterRow" aria-label="Filter categories"></div>
+      <div class="topic-grid" id="topicGrid" aria-live="polite"></div>
+      <p class="empty-state hidden" id="emptyState">No matching topics. Try another search term.</p>
+    </section>
+
+    <section class="section feature-section" id="how-it-works">
+      <div class="wrap feature-layout">
+        <div class="feature-art reveal"><div class="feature-glow"></div><div class="feature-panel glass"><div class="feature-number">01 / 03</div><div class="feature-big-cross">✚</div><div class="feature-panel-label">PAUSE · CHECK · ACT</div></div><span class="feature-tag tag-one">Stay calm</span><span class="feature-tag tag-two">Check safety</span></div>
+        <div class="feature-copy reveal"><div class="eyebrow">SIMPLE STEPS. SAFER ACTIONS.</div><h2>Guidance that puts <span>people first.</span></h2><p>In an emergency, keep the scene safe, get help early and follow instructions from emergency professionals. Our guides are designed to support learning—not replace medical care.</p><div class="mini-steps"><div><span>1</span><p><b>Check</b><small>Make sure the scene is safe.</small></p></div><div><span>2</span><p><b>Call</b><small>Get emergency help when needed.</small></p></div><div><span>3</span><p><b>Care</b><small>Give only the help you are trained to provide.</small></p></div></div></div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="guides">
+      <div class="section-heading reveal"><div><div class="eyebrow">QUICK REFERENCE</div><h2>Essential <span>first steps</span></h2><p>Short reminders for common situations. Open a topic for more detail.</p></div></div>
+      <div class="quick-grid">
+        <article class="quick-card glass reveal"><div class="quick-icon red">✚</div><h3>Severe bleeding</h3><p>Call emergency services. Apply firm, direct pressure with a clean dressing if safe to do so.</p><button data-open="severe-bleeding" class="text-link">Read guide ↗</button></article>
+        <article class="quick-card glass reveal"><div class="quick-icon orange">♨</div><h3>Burns</h3><p>Cool the burn under cool running water. Avoid ice, creams and home remedies.</p><button data-open="burns" class="text-link">Read guide ↗</button></article>
+        <article class="quick-card glass reveal"><div class="quick-icon blue">♡</div><h3>Unresponsive person</h3><p>Call emergency services, check breathing and follow the call handler's instructions.</p><button data-open="unresponsive-person" class="text-link">Read guide ↗</button></article>
+      </div>
+    </section>
+
+    <section class="section medicine-section" id="medicine">
+      <div class="wrap">
+        <div class="section-heading reveal"><div><div class="eyebrow">MEDICINE INFORMATION</div><h2>Understand <span>medicine safety.</span></h2><p>Learn what common medicine groups are generally used for—and why choosing a medicine needs care.</p></div></div>
+        <div class="medicine-alert glass"><span class="alert-mark">!</span><p><b>Important:</b> This is an educational overview, not a prescription or shopping list. Do not take or give medicine based on this page. Ask a parent/guardian and a qualified doctor or pharmacist, especially for children, pregnancy, allergies, ongoing conditions or other medicines. Never guess a dose.</p></div>
+        <div class="medicine-grid" id="medicineGrid"></div>
+      </div>
+    </section>
+
+    <section class="section qr-section" id="share">
+      <div class="wrap qr-layout">
+        <div class="qr-copy reveal"><div class="eyebrow">SHARE FIRST-AID KNOWLEDGE</div><h2>One scan.<br><span>Help within reach.</span></h2><p>Publish this website first, then paste its public HTTPS address here to create a QR code that anyone can scan from anywhere.</p><div class="qr-steps"><span>1</span> Deploy the website online <span>2</span> Paste its public link <span>3</span> Generate and share the QR</div></div>
+        <div class="qr-tool glass reveal"><label for="siteUrl">Your public website URL</label><div class="qr-input-row"><input id="siteUrl" type="url" placeholder="https://your-site.netlify.app" autocomplete="url"><button class="btn btn-primary" id="makeQr">Create QR</button></div><p class="qr-hint" id="qrHint">A local file or localhost address will not work for people outside your device.</p><div class="qr-result hidden" id="qrResult"><div id="qrCode" aria-label="Generated website QR code"></div><b id="qrCaption">Scan to open First Aid</b><div class="qr-actions"><button class="btn btn-quiet" id="downloadQr">Download QR</button><button class="btn btn-quiet" id="copySiteUrl">Copy website link</button></div></div></div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="kit">
+      <div class="section-heading reveal"><div><div class="eyebrow">BE PREPARED</div><h2>Your first-aid <span>kit checklist.</span></h2><p>Keep supplies clean, in date and stored safely away from young children.</p></div></div>
+      <div class="kit-layout glass reveal"><div class="kit-copy"><div class="kit-icon">▣</div><h3>Build a basic kit</h3><p>A first-aid kit should be easy to find and checked regularly. Adapt it to your household and seek guidance from a qualified first-aid trainer.</p><div class="kit-progress"><span id="kitProgress"></span></div><small id="kitProgressText">0 of 10 checked</small></div><div class="kit-list" id="kitList"></div></div>
+    </section>
+
+    <section class="closing wrap reveal"><div class="closing-mark">✚</div><div><div class="eyebrow">KNOWLEDGE CAN HELP</div><h2>Learn today.<br><span>Be prepared tomorrow.</span></h2><p>Save this resource and consider taking an accredited first-aid course.</p></div><a class="btn btn-primary" href="#categories">Browse all topics ↗</a></section>
+  </main>
+
+  <footer class="footer"><div class="wrap footer-inner"><a class="brand" href="#"><span class="brand-mark">✚</span><span>FIRST<span class="brand-light">AID</span></span></a><p>Educational first-aid information. Not a substitute for professional medical advice, diagnosis, treatment or emergency services.</p><div class="footer-bottom"><span>© 2026 First Aid Learning</span><span>Emergency in India: <b>112</b></span><a href="#top" id="backTop">Back to top ↑</a></div></div></footer>
+
+  <div class="modal-backdrop hidden" id="guideModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <article class="guide-modal glass"><button class="modal-close" id="modalClose" aria-label="Close guide">×</button><div class="modal-eyebrow" id="modalCategory">FIRST AID GUIDE</div><h2 id="modalTitle"></h2><p class="modal-intro" id="modalIntro"></p><div class="severity-note" id="modalUrgency"></div><h3>What to do</h3><ol id="modalSteps"></ol><div class="dont-box"><b>What not to do</b><p id="modalDont"></p></div><div class="seek-box"><b>Get medical help</b><p id="modalSeek"></p></div><div class="problem-medicine"><div class="medicine-modal-kicker">MEDICINE INFORMATION FOR THIS PROBLEM</div><h3 id="modalMedicineTitle">Medicine guidance</h3><p id="modalMedicineText"></p><ul id="modalMedicineList"></ul><p class="medicine-caution" id="modalMedicineCaution"></p></div><p class="source-note">General educational guidance. Follow local emergency dispatcher instructions and current clinical guidance. This page cannot assess an individual situation.</p></article>
+  </div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" referrerpolicy="no-referrer"></script>
+  <script src="script.js"></script>
+</body>
+</html>
